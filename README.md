@@ -4,7 +4,7 @@
 
 <p align="center">Simulacija kolonije na planetu od heksagona, izrađena za mobitel.<br>Odaberi jedno polje na nepoznatom planetu i pretvori ga u dom.</p>
 
-<p align="center"><b><a href="https://kow097.github.io/Lost-Colony/">▶ Zaigraj</a></b> · <a href="#instalacija">Instalacija</a> · <a href="#kako-se-igra">Kako se igra</a></p>
+<p align="center"><b><a href="https://kow097.github.io/Lost-Colony/">▶ Zaigraj</a></b> · <a href="#instalacija">Instalacija</a> · <a href="#kako-se-igra">Kako se igra</a> · <a href="MODOVI.md">Modovi</a></p>
 
 <p align="center"><img src="slika-1.jpg" width="240" alt="Glavni izbornik s planetom"> <img src="slika-2.jpg" width="240" alt="Naselje s radionicama i poljem"> <img src="slika-3.jpg" width="240" alt="Stablo znanja"></p>
 
@@ -17,7 +17,7 @@
 - **Gradnja i proizvodnja.** Sobe, struja, grijanje, radionice, polja, stoka i pet grana istraživanja.
 - **Frakcije.** Trgovina, karavane, zadaci, napadi, opsade i osvajanje naselja.
 - **Pet početaka i tri pripovjedača**, od mirnog do nemilosrdnog.
-- **Modovi** u običnom JSON-u, bez programiranja.
+- **Modovi** u običnom JSON-u, bez programiranja. [Upute](MODOVI.md)
 - **Deset jezika:** hrvatski, engleski, srpski, slovenski, njemački, talijanski, španjolski, francuski, portugalski i poljski.
 - **Bez interneta, oglasa i računa.** Nakon prvog otvaranja igra radi i izvan mreže.
 
@@ -77,6 +77,18 @@ Ciljevi i vodič vode te kroz početak. Možeš ih isključiti u Postavkama.
 - **Kraj igre:** istraži Dalekosežni signal i drži odašiljač pod strujom 72 sata.
 
 Podrobniji savjeti nalaze se u igri, pod **Pomoć**.
+
+## Modovi
+
+Za igru možeš izraditi vlastite modove: nove predmete, oružja, građevine, recepte, istraživanja, životinje, događaje, početke igre i drugo. Mod je JSON koji u igri dodaš pod **Modovi**, kao datoteku ili zalijepljen kod.
+
+Sve potrebno nalazi se u datoteci **[MODOVI.md](MODOVI.md)**: upute korak po korak, opis svih polja, popis postojećeg sadržaja i cijeli primjer moda.
+
+**Mod ti može napraviti i AI.** Ubaci `MODOVI.md` u bilo koji AI chat i opiši što želiš, na primjer:
+
+> Prema uputama iz privitka napravi mod koji dodaje pčele, košnicu i med.
+
+Dobiveni JSON kopiraj u igru pod **Modovi → Zalijepi kod**.
 
 ## Spremanje
 
