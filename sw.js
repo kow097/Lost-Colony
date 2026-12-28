@@ -1,5 +1,5 @@
 /* Lost Colony: rad bez interneta. Služi i index.html i dev.html. */
-const V='lost-colony-v1';
+const V='lost-colony-v5';
 self.addEventListener('install',()=>self.skipWaiting());
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(K=>Promise.all(K.filter(k=>k.startsWith('lost-colony-')&&k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 const keyOf=r=>{const u=new URL(r.url);u.search=u.hash='';if(u.pathname.endsWith('/'))u.pathname+='index.html';return u.href};

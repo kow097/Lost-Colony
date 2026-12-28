@@ -17,7 +17,7 @@
 - **Gradnja i proizvodnja.** Sobe, struja, grijanje, radionice, polja, stoka i pet grana istraživanja.
 - **Frakcije.** Trgovina, karavane, zadaci, napadi, opsade i osvajanje naselja.
 - **Pet početaka i tri pripovjedača**, od mirnog do nemilosrdnog.
-- **Modovi** u običnom JSON-u, bez programiranja. [Upute](MODOVI.md)
+- **Modovi** koji mogu promijeniti gotovo sve u igri, u običnom JSON-u bez programiranja ili uz JavaScript. [Upute](MODOVI.md)
 - **Deset jezika:** hrvatski, engleski, srpski, slovenski, njemački, talijanski, španjolski, francuski, portugalski i poljski.
 - **Bez interneta, oglasa i računa.** Nakon prvog otvaranja igra radi i izvan mreže.
 
@@ -80,7 +80,15 @@ Podrobniji savjeti nalaze se u igri, pod **Pomoć**.
 
 ## Modovi
 
-Za igru možeš izraditi vlastite modove: nove predmete, oružja, građevine, recepte, istraživanja, životinje, događaje, početke igre i drugo. Mod je JSON koji u igri dodaš pod **Modovi**, kao datoteku ili zalijepljen kod.
+Mod može dodati, izmijeniti, zamijeniti i ukloniti gotovo sve u igri: predmete, oružja, građevine, recepte, istraživanja, usjeve, životinje, ljude i njihove potrebe, bolesti, neprijatelje, biome, događaje, početke igre, zvukove, crteže, tekstove i brojke svih pravila. Mijenja i sučelje: kartice, naredbe, gumbe, prozore, izbornike, HUD i prečace.
+
+Građevine se slažu od gotovih i vlastitih komponenti, mogu zauzimati više polja i okretati se, a događaji mogu imati izbore, brojače i okidače.
+
+Tko zna programirati, modu može dodati i JavaScript: nove poslove kolonista, sustave, izgled karte, crtanje i izmjenu bilo koje funkcije igre. Takav mod radi tek kad ga igrač dopusti, a ako pogriješi, igra ga zaustavi i nastavi bez njega. Mod je JSON koji u igri dodaš pod **Modovi**, kao datoteku ili zalijepljen kod.
+
+- **Više modova zajedno.** Redoslijed mijenjaš strelicama. Mod može tražiti drugi mod i koristiti njegov sadržaj, a igra upozorava na sukobe.
+- **Osnovni sadržaj kao primjer.** Sve što igra ima možeš preuzeti u istom obliku u kojem se pišu modovi.
+- **Bez straha za spremljene igre.** Prije učitavanja s drukčijim modovima igra sprema kopiju. Ako se s modom ne može pokrenuti, nudi pokretanje bez modova.
 
 Sve potrebno nalazi se u datoteci **[MODOVI.md](MODOVI.md)**: upute korak po korak, opis svih polja, popis postojećeg sadržaja i cijeli primjer moda.
 
